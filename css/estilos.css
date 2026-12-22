@@ -1,4 +1,103 @@
-body {
-  background-color: black;
-  color: white;
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* 
+  Design Tokens
+  -------------
+  Estos custom properties son tokens de diseño: valores centralizados 
+  (colores, espaciados, tipografías, etc.) que se usan en toda la interfaz.
+
+  En lugar de repetir valores mágicos por el CSS, los definimos una sola vez 
+  aquí. Así el diseño se mantiene consistente, es más fácil de mantener 
+  y permite cambiar el tema (o ajustar una escala) modificando solo este archivo.
+
+*/
+:root {
+  /* Background */
+  --bg-900: hsl(214, 25%, 11%);       /* más oscuro */
+  --bg-800: hsl(212, 19%, 16%);
+  --bg-800-75: hsl(212, 19%, 16%, 75%);
+  --bg-700: hsl(212, 19%, 25%);       /* más claro de los bg */
+
+  /* Text / texto base */
+  --text: hsl(215, 25%, 85%);
+
+  /* Accent / color de acento */
+  --accent-900: hsl(22, 44%, 12%);    /* más oscuro */
+  --accent-500: hsl(22, 100%, 65%);
+  --accent-300: hsl(22, 100%, 85%);   /* más claro */
 }
+
+/* Clase 2 */
+/* Estilos generales del sitio */
+body {
+  background-color: var(--bg-900);
+  color: var(--text);
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.5;
+}
+
+header {
+  background-color: var(--bg-700);
+  padding: 1rem;
+}
+
+main {
+  padding: 1rem;
+}
+
+section {
+  padding: 2rem 0;
+  
+  width: min(62rem, 100%);
+
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 400;
+}
+
+h2 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 400;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+/* Ejemplo clase 2, modelo de caja */
+.modelo-de-caja {
+  background-color: var(--bg-700);
+  color: white;
+
+  /*Parámetros de alto y ancho*/
+  width: 250px;
+  height: 250px;
+
+  border: 2px solid var(--accent-500); /* grosor estilo color */
+
+  border-width: 2px; /* grosor */
+  border-style: solid; /* estilo */
+  border-color: var(--accent-500); /* color */
+
+  padding: 16px;
+
+  padding-top: 16px;
+  padding-right: 16px;
+  padding-bottom: 16px;
+  padding-left: 16px;
+
+  padding: 32px 16px; /* arriba y abajo, izquierda y derecha */
+
+  padding: 16px 32px 8px;
+
+  margin: 16px;
+
+  margin: 16px auto;
+}
+
