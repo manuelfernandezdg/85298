@@ -27,6 +27,14 @@
   --accent-300: hsl(22, 100%, 85%);   /* más claro */
 }
 
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
 /* Clase 2 */
 /* Estilos generales del sitio */
 body {
@@ -41,6 +49,7 @@ header {
   background-color: var(--bg-700);
   padding: 1rem;
 }
+
 
 main {
   padding: 1rem;
@@ -101,3 +110,62 @@ h3 {
   margin: 16px auto;
 }
 
+/* Clase 3, Modelo de Caja y unidades relativas. Introducción al diseño adaptable y responsivo */
+
+.contenedor-items {
+  padding: 1rem;
+}
+
+.item {
+  background-color: var(--bg-800);
+  padding: 1rem;
+  border: 1px solid var(--accent-500);
+
+  width: min(14rem, 100%);
+
+  margin: 0 auto;
+}
+
+/* Estilos para los links */
+/* LVHA, link, visited, hover y active */
+/* Reposo / Visitado */
+
+/*Link header*/
+a.link_header:link,
+a.link_header:visited {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--accent-500);
+}
+/* Hover / Activado*/
+a.link_header:hover,
+a.link_header:active {
+  color: var(--accent-300);
+}
+
+/*Link nav*/
+/* Reposo / Visitado */
+a.link_nav:link,
+a.link_nav:visited {
+  color: var(--text);
+}
+
+/* Hover / Activado*/
+a.link_nav:hover,
+a.link_nav:active {
+  color: var(--accent-500);
+}
+
+/* Imágenes */
+
+img {
+  width: 100%;
+}
+
+#bienvenida {
+  background-image: url('../img/bienvenida.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 32rem;
+}
